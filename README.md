@@ -2,7 +2,7 @@
 
 A hybrid recommendation system built on **MySQL + MongoDB**, using the [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews) dataset (568k reviews).
 
-The project explores the strengths of relational and document databases side-by-side: MySQL handles structured queries and referential integrity; MongoDB handles denormalized, user-centric reads at high throughput.
+The project explores the strengths of relational and document databases side-by-side: MySQL handles structured queries and referential integrity and MongoDB handles denormalized, user-centric reads at high throughput.
 
 ---
 
