@@ -1,0 +1,4 @@
+pandas>=2.0
+pymongo>=4.0
+mysql-connector-python>=8.0
+python-dotenv>=1.0
